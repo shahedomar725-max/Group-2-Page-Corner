@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Corner · Books</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="logo">📚 Page Corner</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="books.html" class="active">Books</a>
+      <a href="borrow.html">Borrow</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Our books</h1>
+
+    <div class="filters">
+      <button id="allBtn" class="active">All</button>
+      <button id="novelBtn">Novel</button>
+      <button id="scienceBtn">Science</button>
+      <button id="kidsBtn">Kids</button>
+    </div>
+
+    <p id="count"></p>
+
+    <div id="books" class="grid"></div>
+  </main>
+
+  <footer>Page Corner · 2026</footer>
+
+  <script src="js/books.js"></script>
+  <script src="js/filter.js"></script>
+</body>
+</html>

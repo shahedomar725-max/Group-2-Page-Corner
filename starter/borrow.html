@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Corner · Borrow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="logo">📚 Page Corner</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="borrow.html" class="active">Borrow</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Borrow a book</h1>
+
+    <form id="borrowForm" class="box">
+      <label for="nameInput">Your name</label>
+      <input id="nameInput" placeholder="Your name">
+
+      <label for="bookSelect">The book</label>
+      <select id="bookSelect">
+        <option value="0.75">The Old Garden (0.75 JD a week)</option>
+        <option value="1.00">Space for Everyone (1.00 JD a week)</option>
+        <option value="0.50">The Brave Little Cat (0.50 JD a week)</option>
+      </select>
+
+      <label for="weeksInput">How many weeks?</label>
+      <input id="weeksInput" type="number" placeholder="1">
+
+      <button type="submit">Borrow</button>
+      <p id="borrowMsg"></p>
+    </form>
+
+    <p>Borrow for 4 weeks or more: 20% off!</p>
+  </main>
+
+  <footer>Page Corner · 2026</footer>
+
+  <script src="js/borrow.js"></script>
+</body>
+</html>

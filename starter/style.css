@@ -1,0 +1,182 @@
+/* Page Corner: the colors */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #F4F7F5;
+  color: #1F3A33;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #1F3A33;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+
+nav a.active {
+  color: #9ED8C3;
+  font-weight: bold;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+button {
+  font-size: 16px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #2E8B70;
+  color: white;
+  cursor: pointer;
+}
+
+.hero {
+  background-color: #D5E8E0;
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.box {
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+/* the list page */
+.filters button {
+  background-color: #D5E8E0;
+  color: #1F3A33;
+  margin-right: 6px;
+}
+
+.filters button.active {
+  background-color: #1F3A33;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 14px;
+  padding: 14px 18px;
+  border-top: 6px solid #2E8B70;
+}
+
+.card h3 {
+  margin: 0 0 4px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #B5542F;
+  margin: 0;
+}
+
+.tag {
+  font-size: 13px;
+  color: #777777;
+  margin: 0;
+}
+
+.novel {
+  border-top-color: #2E8B70;
+}
+
+.science {
+  border-top-color: #4A6FB5;
+}
+
+.kids {
+  border-top-color: #E39B2D;
+}
+
+/* the form */
+form label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+form input,
+form select {
+  font-size: 16px;
+  padding: 8px;
+  width: 100%;
+  max-width: 320px;
+  border: 1px solid #bbbbbb;
+  border-radius: 8px;
+}
+
+form button {
+  display: block;
+  margin-top: 16px;
+}
+
+.error {
+  color: #B3261E;
+  font-weight: bold;
+}
+
+.success {
+  color: #2F6B45;
+  font-weight: bold;
+}
+
+/* used by JS */
+.hidden {
+  display: none;
+}
+
+body.dark {
+  background-color: #17171c;
+  color: #eeeeee;
+}
+
+body.dark .hero,
+body.dark .box,
+body.dark .card {
+  background-color: #2a2a33;
+  color: #eeeeee;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #888888;
+  font-size: 14px;
+}
